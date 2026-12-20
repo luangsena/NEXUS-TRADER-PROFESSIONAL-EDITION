@@ -1,0 +1,36 @@
+{
+  "name": "nexus-trader",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:visual": "node node_modules/esbuild/bin/esbuild src/__test_visual__.ts --bundle --platform=node --format=esm --outfile=src/__test_visual__.mjs --log-level=warning && node --disable-warning=ExperimentalWarning src/__test_visual__.mjs",
+    "test:ta": "node node_modules/esbuild/bin/esbuild src/__test_ta__.ts --bundle --platform=node --format=esm --outfile=src/__test_ta__.mjs --log-level=warning && node --disable-warning=ExperimentalWarning src/__test_ta__.mjs",
+    "test:ta:cross": "node node_modules/esbuild/bin/esbuild src/__test_ta_cross__.ts --bundle --platform=node --format=esm --outfile=src/__test_ta_cross__.mjs --log-level=warning && node --disable-warning=ExperimentalWarning src/__test_ta_cross__.mjs",
+    "test:part5": "node node_modules/esbuild/bin/esbuild src/__test_part5__.ts --bundle --platform=node --format=esm --outfile=src/__test_part5__.mjs --log-level=warning && node --disable-warning=ExperimentalWarning src/__test_part5__.mjs",
+    "test:part6": "node node_modules/esbuild/bin/esbuild src/__test_part6__.ts --bundle --platform=node --format=esm --outfile=src/__test_part6__.mjs --log-level=warning && node --disable-warning=ExperimentalWarning src/__test_part6__.mjs",
+    "test:part7": "node node_modules/esbuild/bin/esbuild src/__test_part7__.ts --bundle --platform=node --format=esm --outfile=src/__test_part7__.mjs --log-level=warning && node --disable-warning=ExperimentalWarning src/__test_part7__.mjs",
+    "test:regression": "node node_modules/esbuild/bin/esbuild src/__test_regression__.ts --bundle --platform=node --format=esm --outfile=src/__test_regression__.mjs --log-level=warning && node --disable-warning=ExperimentalWarning src/__test_regression__.mjs",
+    "test:real": "node node_modules/esbuild/bin/esbuild src/__test_real_charts__.ts --bundle --platform=node --format=esm --outfile=src/__test_real_charts__.mjs --log-level=warning && node --disable-warning=ExperimentalWarning src/__test_real_charts__.mjs",
+    "test:all": "npm run test:ta && npm run test:part5 && npm run test:part6 && npm run test:part7 && npm run test:regression && npm run test:audit:v4 && npm run test:real",
+    "test": "npm run test:regression",
+    "test:audit:v4": "node node_modules/esbuild/bin/esbuild src/__test_audit_v4__.ts --bundle --platform=node --format=esm --outfile=src/__test_audit_v4__.mjs --log-level=warning && node --disable-warning=ExperimentalWarning src/__test_audit_v4__.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.542.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.2",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.3"
+  }
+}
