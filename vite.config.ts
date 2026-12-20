@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
+  base: '/NEXUS-TRADER-PROFESSIONAL-EDITION/',
   plugins: [react(), tailwindcss()],
-  base: process.env.GITHUB_PAGES === 'true' ? '/NEXUS-TRADER-PROFESSIONAL-EDITION/' : '/',
 })
